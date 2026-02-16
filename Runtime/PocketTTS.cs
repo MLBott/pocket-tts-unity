@@ -33,8 +33,8 @@ namespace PocketTTS
         public string flowLmMainPath = string.Empty;
         public string flowLmFlowPath = string.Empty;
 
-        protected PocketTTSModel pocketTTS;
-        protected PocketTTSVoices voices;
+        public PocketTTSModel pocketTTS;
+        public PocketTTSVoices voices;
         protected MimiEncoder encoder;
         protected AudioSource audioSource;
 

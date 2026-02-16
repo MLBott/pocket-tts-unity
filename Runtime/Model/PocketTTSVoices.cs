@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Threading;
 using UnityEngine;
 
@@ -68,6 +69,12 @@ namespace PocketTTS
                 return _voices[voiceId];
             }
             return null;
+        }
+
+        public List<string> GetVoiceNames()
+        {
+            if (_voices == null) return new List<string>();
+            return _voices.Keys.ToList();
         }
 
         void RunInitModel(CancellationToken cts)
